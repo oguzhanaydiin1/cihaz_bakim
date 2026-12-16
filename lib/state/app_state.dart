@@ -5,11 +5,13 @@ import 'dart:math' as math;
 import 'package:flutter/widgets.dart';
 
 import '../core/i18n.dart';
+import '../core/format.dart';
 import '../core/modules.dart';
 import '../core/theme.dart' show applyThemeMode;
 import '../models/models.dart';
 import '../services/cleaner_service.dart';
 import '../services/isolate_runner.dart';
+import '../services/piti_link.dart';
 import '../services/settings_store.dart';
 import '../services/updater.dart';
 
@@ -216,6 +218,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
 
   Future<void> _record(String title, int bytes) async {
     if (bytes <= 0) return;
+    PitiLink.send('say', text: L.t('Harika, ${formatBytes(bytes)} yer açtın!', 'Nice, you freed ${formatBytes(bytes)}!'), source: 'Harrier');
     settings.totalFreed += bytes;
     settings.history.insert(0, HistoryEntry(date: DateTime.now(), title: title, bytes: bytes));
     if (settings.history.length > 50) settings.history.removeRange(50, settings.history.length);
