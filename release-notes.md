@@ -1,3 +1,3 @@
-Destek ol düğmesi geldi.
+Pıtı bağlantısı geldi.
 
-- Hakkında ekranında "Bir kahve ısmarla" düğmesi (Buy Me a Coffee). Uygulama ücretsiz ve reklamsız; isteyen buradan destek olabilir.
+- Windows'ta Pıtı (OA Labs masaüstü yol arkadaşı) açıksa temizlik bitince kaç MB ya da GB yer açtığını o söyler. Pıtı kapalıysa hiçbir şey değişmez.
